@@ -141,8 +141,12 @@ I'm a polyglot, ambivert and loves Sci-Fi
 ### ⚡ Recent Activity
 
 <!-- START_SECTION:activity -->
-- Active on cloud infrastructure, DevOps pipelines, and open-source projects.
-- Exploring new architectures with AWS, Terraform, and Kubernetes.
+- 🌱 created branch `main` in [azhar22k/sorcerer-supreme-chrome-theme](https://github.com/azhar22k/sorcerer-supreme-chrome-theme) `(Dec 12)`
+- 🚀 pushed 0 commits to [azhar22k/sorcerer-supreme-vscode-theme](https://github.com/azhar22k/sorcerer-supreme-vscode-theme) `(Dec 12)`
+- 🌱 created branch `main` in [azhar22k/sorcerer-supreme-vscode-theme](https://github.com/azhar22k/sorcerer-supreme-vscode-theme) `(Dec 12)`
+- 🚀 pushed 0 commits to [azhar22k/sorcerer-supreme-chrome-theme](https://github.com/azhar22k/sorcerer-supreme-chrome-theme) `(Dec 12)`
+- ⭐ starred [azhar22k/sorcerer-supreme-vscode-theme](https://github.com/azhar22k/sorcerer-supreme-vscode-theme) `(Dec 12)`
+- ⭐ starred [azhar22k/sorcerer-supreme-chrome-theme](https://github.com/azhar22k/sorcerer-supreme-chrome-theme) `(Dec 12)`
 <!-- END_SECTION:activity -->
 
 <br clear="both"/>
